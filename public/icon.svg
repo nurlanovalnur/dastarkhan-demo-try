@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Dastarkhan">
+  <rect width="128" height="128" rx="28" fill="#123D2D"/>
+  <path d="M64 19c9 17 21 24 38 27-17 9-24 21-27 38-9-17-21-24-38-27 17-9 24-21 27-38Z" fill="none" stroke="#C59A3A" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M42 74c8 4 13 10 16 21 4-8 10-13 21-16-8-4-13-10-16-21-4 8-10 13-21 16Z" fill="none" stroke="#F7F1E7" stroke-width="5" stroke-linejoin="round"/>
+</svg>

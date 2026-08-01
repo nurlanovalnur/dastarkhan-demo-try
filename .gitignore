@@ -1,0 +1,10 @@
+node_modules
+.next
+.next-dev
+.next-build
+out
+.pnpm-store
+tsconfig.tsbuildinfo
+.env*.local
+dist
+*.log
